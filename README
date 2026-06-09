@@ -1,0 +1,34 @@
+# Calculator
+
+A fully functional calculator built with HTML, CSS and JavaScript as part of [The Odin Project](https://www.theodinproject.com/lessons/foundations-calculator) Foundations curriculum.
+
+## Features
+
+- Addition, subtraction, multiplication and division
+- Chained calculations — evaluates on the fly as you enter operators
+- Backspace button to undo last digit
+- Clear (AC) button to reset everything
+- Divide by zero protection with a snarky message
+- Decimal point support
+- Rounds long floating point results so they don't overflow the display
+
+## How to Use
+
+1. Click a number
+2. Click an operator (`+`, `-`, `×`, `÷`)
+3. Click another number
+4. Click `=` to see the result
+
+## Built With
+
+- HTML
+- CSS (Grid for button layout)
+- Vanilla JavaScript
+
+## What I Learned
+
+- DOM manipulation with `querySelector` and `querySelectorAll`
+- Event listeners and how clicks trigger functions
+- Managing state with variables (`firstNumber`, `operator`, `secondNumber`)
+- Handling edge cases like divide by zero, chained operations and floating point rounding
+
